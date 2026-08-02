@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg"> <!-- Giữ nguyên màu nền đồng bộ -->
+
+    <!-- ================= NHÓM NỘI DUNG CHÍNH GIỮA ================= -->
+    <!-- app:layout_constraintBottom_toTopOf đẩy cụm này né nút Button ở dưới ra, giúp nó căn giữa hoàn hảo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="32dp"
+        app:layout_constraintBottom_toTopOf="@id/btnTrackOrder"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Icon túi cà phê (Tạm dùng icon hệ thống, bạn thay bằng vector của bạn nhé) -->
+        <ImageView
+            android:id="@+id/ivSuccessIcon"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_marginBottom="24dp"
+            android:src="@drawable/ic_order_success"
+            app:tint="@color/text_main" />
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:id="@+id/tvOrderSuccessTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="Order Success"
+            android:textColor="#1A1B1F"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- Lời nhắn (Dùng \n để ngắt dòng đúng thiết kế) -->
+        <TextView
+            android:id="@+id/tvSuccessMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:lineSpacingExtra="6dp"
+            android:text="Your order has been placed successfully.\nFor more details, go to my orders."
+            android:textColor="#A9A9A9"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <!-- ================= NÚT TRACK MY ORDER ================= -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTrackOrder"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginBottom="32dp"
+        android:backgroundTint="@color/text_main"
+        android:text="Track My Order"
+        android:textAllCaps="false"
+        android:textColor="@color/card_bg"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:cornerRadius="27dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_bg">#121212</color> <!-- Nền app tối -->
+    <color name="text_main">#FFFFFF</color> <!-- Chữ chính màu trắng -->
+    <color name="card_bg">#1E1E1E</color> <!-- Nền thẻ màu xám đậm -->
+    <color name="card_dark">#1A252E</color> <!-- Thẻ màu tối đồng bộ hơn -->
+</resources>

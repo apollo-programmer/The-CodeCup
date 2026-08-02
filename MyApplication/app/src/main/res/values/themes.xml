@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. ĐẢM BẢO dùng DayNight -->
+    <style name="Theme.MyApplication" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Các thông số màu mặc định của bạn -->
+        <item name="colorPrimary">@color/text_main</item>
+        <item name="colorPrimaryVariant">@color/text_main</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+</resources>

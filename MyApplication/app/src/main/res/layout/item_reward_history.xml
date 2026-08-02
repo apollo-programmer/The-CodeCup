@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="24dp"
+    android:paddingVertical="16dp">
+
+    <!-- Tên món nước -->
+    <TextView
+        android:id="@+id/tvRewardName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Americano"
+        android:textColor="#1A1B1F"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <!-- Thời gian -->
+    <TextView
+        android:id="@+id/tvRewardDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvRewardName"
+        android:layout_marginTop="4dp"
+        android:text="24 June | 12:30 PM"
+        android:textColor="#A9A9A9"
+        android:textSize="11sp" />
+
+    <!-- Điểm thưởng -->
+    <TextView
+        android:id="@+id/tvRewardPoints"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:text="+ 12 Pts"
+        android:textColor="#1A1B1F"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <!-- Đường kẻ mờ phân cách -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@id/tvRewardDate"
+        android:layout_marginTop="16dp"
+        android:background="#EAEAEA" />
+
+</RelativeLayout>

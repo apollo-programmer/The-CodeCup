@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tăng bo góc lên 32dp để tạo thành hình viên thuốc hoàn hảo -->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="32dp"
+    android:layout_marginBottom="24dp"
+    app:cardCornerRadius="32dp"
+    app:cardBackgroundColor="@color/card_bg"
+    app:cardElevation="12dp"> <!-- Thêm đổ bóng (shadow) để tạo cảm giác trôi nổi -->
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@android:color/transparent"
+        app:elevation="0dp"
+        app:menu="@menu/bottom_nav_menu"
+        app:labelVisibilityMode="unlabeled"
+        app:itemIconSize="26dp"
+
+        app:itemBackground="@android:color/transparent"
+        app:itemRippleColor="@android:color/transparent" />
+
+</com.google.android.material.card.MaterialCardView>
